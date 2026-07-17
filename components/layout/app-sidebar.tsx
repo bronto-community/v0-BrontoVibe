@@ -206,7 +206,7 @@ export function AppSidebar() {
           <ApiKeySettings />
           <ThemeToggle />
           <a
-            href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FBrontoStephen%2FBrontoVibe"
+            href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fbronto-community%2Fv0-BrontoVibe"
             target="_blank"
             rel="noopener noreferrer"
             title="Deploy on Vercel"

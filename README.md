@@ -35,7 +35,7 @@ Open [http://localhost:3000](http://localhost:3000) and enter your Bronto API ke
 ### Deploy to Vercel
 
 <p align="center">
-  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FBrontoStephen%2FBrontoVibe">
+  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fbronto-community%2Fv0-BrontoVibe">
     <img src="https://vercel.com/button" alt="Deploy with Vercel" />
   </a>
 </p>
@@ -90,7 +90,7 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 
 ## License
 
-MIT License - feel free to use this as a starting point for your own observability tools.
+This project is licensed under the [Apache License 2.0](LICENSE) - feel free to use it as a starting point for your own observability tools.
 
 ---
 

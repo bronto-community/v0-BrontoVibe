@@ -144,7 +144,7 @@ export function ApiKeyGate({ children }: ApiKeyGateProps) {
               Want your own custom observability dashboard? Deploy on v0 and vibecode your own Bronto UI.
             </p>
             <a
-              href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FBrontoStephen%2FBrontoVibe"
+              href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fbronto-community%2Fv0-BrontoVibe"
               target="_blank"
               rel="noopener noreferrer"
               className="flex justify-center"
